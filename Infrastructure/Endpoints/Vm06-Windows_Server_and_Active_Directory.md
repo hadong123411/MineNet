@@ -1,6 +1,6 @@
 # MineNet V1 | VM06 – Windows Server and Active Directory
 
-> **Author:** Ha Ham (`hadong123411`)  
+> **Author:** Ha Dong (`hadong123411`)  
 > **Date created:** 2 December 2026  
 > **Last updated:** 2 December 2026  
 > **Version:** 1.0  
