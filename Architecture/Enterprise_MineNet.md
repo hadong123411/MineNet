@@ -1,6 +1,6 @@
 # MineNet V1 | Enterprise Architecture Report
 
-> **Author:** Ha Ham (`hadong123411`)  
+> **Author:** Ha Dong (`hadong123411`)  
 > **Date created:** 2 December 2026  
 > **Last updated:** 2 December 2026  
 > **Document version:** 1.0  
