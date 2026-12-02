@@ -1,0 +1,211 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="NF6UTdn5KY1XR8uJ9qgs">
+    <mxGraphModel dx="5111" dy="2364" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Internet" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="aHkDh1c9gR-DCEyGR97P-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="160" as="sourcePoint" />
+            <mxPoint x="450" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Microsoft Azure" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="VM01 - OPNsense Firewall&lt;div&gt;-----------------------------&lt;/div&gt;&lt;div&gt;Routing / NAT / Firewall&lt;/div&gt;&lt;div&gt;Wireguard VPN&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="120" x="340" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-10" edge="1" parent="1" source="aHkDh1c9gR-DCEyGR97P-7" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="aHkDh1c9gR-DCEyGR97P-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="500" y="470" as="sourcePoint" />
+            <mxPoint x="500" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Microsoft Azure VNET&lt;div&gt;10.10.0.0/16&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="240" x="280" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-13" edge="1" parent="1" source="aHkDh1c9gR-DCEyGR97P-12" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="aHkDh1c9gR-DCEyGR97P-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="460" as="sourcePoint" />
+            <mxPoint x="370" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="HR Department&lt;div&gt;10.10.20.0/24&lt;/div&gt;&lt;div&gt;-----------------------------&lt;/div&gt;&lt;div&gt;VM03&lt;/div&gt;&lt;div&gt;Windows 11&lt;/div&gt;&lt;div&gt;HR Workstation&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="120" x="-20" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Finance Deparment&lt;div&gt;10.10.30.0/24&lt;/div&gt;&lt;div&gt;-----------------------------&lt;/div&gt;&lt;div&gt;VM04&lt;/div&gt;&lt;div&gt;Windows 11&lt;/div&gt;&lt;div&gt;Finance PC&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="120" x="340" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Operation Department&lt;div&gt;10.10.40.0/24&lt;/div&gt;&lt;div&gt;-----------------------------VM05&lt;/div&gt;&lt;div&gt;Ubuntu Desktop&lt;/div&gt;&lt;div&gt;Operational Workstation&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="120" x="700" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-17" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="460" as="sourcePoint" />
+            <mxPoint x="400" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-18" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="160" y="460" as="sourcePoint" />
+            <mxPoint x="640" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-19" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="40.000000000000455" y="510" as="sourcePoint" />
+            <mxPoint x="40" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-20" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="510" as="sourcePoint" />
+            <mxPoint x="400" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-21" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="760" y="510" as="sourcePoint" />
+            <mxPoint x="760" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-22" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="720" as="sourcePoint" />
+            <mxPoint x="220" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-23" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="580" y="720" as="sourcePoint" />
+            <mxPoint x="580" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-24" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-320" y="460" as="sourcePoint" />
+            <mxPoint x="160" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-25" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="640" y="460" as="sourcePoint" />
+            <mxPoint x="1120" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="IT Department&lt;div&gt;10.10.10.0/24&lt;/div&gt;&lt;div&gt;-----------------------------&lt;/div&gt;&lt;div&gt;VM02&lt;/div&gt;&lt;div&gt;Windows 11&lt;/div&gt;&lt;div&gt;IT Workstation&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="120" x="-380" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="SOC / Security Department&lt;div&gt;10.10.50.0/24&lt;/div&gt;&lt;div&gt;-----------------------------VM08 - Wazuh SIEM&lt;/div&gt;&lt;div&gt;VM09 - Suricata Sensor&lt;/div&gt;&lt;div&gt;VM13 - Defensive AI&lt;/div&gt;&lt;div&gt;Python Policy Engine&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="120" x="1060" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-28" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-320" y="510" as="sourcePoint" />
+            <mxPoint x="-320" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-29" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1120" y="510" as="sourcePoint" />
+            <mxPoint x="1120" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Shared Infrastructure" vertex="1">
+          <mxGeometry height="30" width="160" x="500" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Security Zones" vertex="1">
+          <mxGeometry height="30" width="160" x="140" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-32" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-140" y="720" as="sourcePoint" />
+            <mxPoint x="-140" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Isolated Testing Environment" vertex="1">
+          <mxGeometry height="30" width="160" x="-220" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-38" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="aHkDh1c9gR-DCEyGR97P-31" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="800" as="sourcePoint" />
+            <mxPoint x="380" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-39" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="580" y="800" as="sourcePoint" />
+            <mxPoint x="580" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-40" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-140" y="800" as="sourcePoint" />
+            <mxPoint x="-140" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-42" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="800" as="sourcePoint" />
+            <mxPoint x="320" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-43" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="800" as="sourcePoint" />
+            <mxPoint x="680" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-47" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-140" y="880" as="sourcePoint" />
+            <mxPoint x="-140" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-48" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="880" as="sourcePoint" />
+            <mxPoint x="120" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-49" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="880" as="sourcePoint" />
+            <mxPoint x="320" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-50" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="880" as="sourcePoint" />
+            <mxPoint x="480" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-51" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="680" y="880" as="sourcePoint" />
+            <mxPoint x="680" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Testing Zone&lt;div&gt;10.10.100.0/24&lt;/div&gt;&lt;div&gt;-----------------------------&lt;/div&gt;&lt;div&gt;VM11 - Ubuntu Server&lt;/div&gt;&lt;div&gt;Vulnerable Web App&lt;/div&gt;&lt;div&gt;VM12 - Offensive AI&lt;/div&gt;&lt;div&gt;Controlled Attack Tests&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="120" x="-200" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="DMZ&lt;div&gt;10.10.80.0/24&lt;/div&gt;&lt;div&gt;-----------------------------&lt;/div&gt;&lt;div&gt;VM10 - Ubuntu Server&lt;/div&gt;&lt;div&gt;Secure Web Application&lt;/div&gt;&lt;div&gt;Flask / Nginx&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="120" x="60" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Management Zone&lt;div&gt;10.10.90.0/24&lt;/div&gt;&lt;div&gt;-----------------------------Restricted Admin Access&lt;/div&gt;&lt;div&gt;Wireguard VPN Acess&lt;/div&gt;&lt;div&gt;IT Administrative&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="120" x="260" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Shared Server Zone&lt;div&gt;10.10.60.0/24&lt;/div&gt;&lt;div&gt;-----------------------------VM06 - Windows Server&lt;/div&gt;&lt;div&gt;Active Directory&lt;/div&gt;&lt;div&gt;DNS / SMB File Sharing&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="120" x="420" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="aHkDh1c9gR-DCEyGR97P-59" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Database Zone&lt;div&gt;10.10.70.0/24&lt;/div&gt;&lt;div&gt;-----------------------------VM07 - Ubuntu Server&lt;/div&gt;&lt;div&gt;PostgreSQL Database&lt;/div&gt;&lt;div&gt;Enterprise Data&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="120" x="620" y="880" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
