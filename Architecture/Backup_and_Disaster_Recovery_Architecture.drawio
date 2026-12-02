@@ -1,0 +1,145 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="NF6UTdn5KY1XR8uJ9qgs">
+    <mxGraphModel dx="3445" dy="1950" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Enterprise System" vertex="1">
+          <mxGeometry height="40" width="320" x="280" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Project Preservation" vertex="1">
+          <mxGeometry height="40" width="320" x="280" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-47" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="pdXSynhcrm1dWzPSMkiw-44" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="120" as="sourcePoint" />
+            <mxPoint x="420" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-52" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="200" as="sourcePoint" />
+            <mxPoint x="320" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;Window Infrastructure&amp;nbsp;&lt;/div&gt;&lt;div&gt;--------------------------------------&lt;/div&gt;&lt;div&gt;VM06 - Windows Server&lt;/div&gt;&lt;div&gt;Active Directory&lt;/div&gt;&lt;div&gt;DNS&lt;/div&gt;&lt;div&gt;File Sharing&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="240" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-54" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="200" as="sourcePoint" />
+            <mxPoint x="560" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;Linux Infrastructure&lt;/div&gt;&lt;div&gt;---------------------------------------&lt;/div&gt;&lt;div&gt;VM07 - PostgreSQL&lt;/div&gt;&lt;div&gt;Application Data&lt;/div&gt;&lt;div&gt;Configuration Files&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="480" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-56" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="160" as="sourcePoint" />
+            <mxPoint x="560" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-57" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="160" as="sourcePoint" />
+            <mxPoint x="440" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-58" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="560" as="sourcePoint" />
+            <mxPoint x="440" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-59" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Protected Backup Storage&lt;div&gt;---------------------------------------Azure Backup Vault&lt;/div&gt;&lt;div&gt;Azure Storage&lt;/div&gt;&lt;div&gt;Restricted Permissions&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="360" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-60" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="520" as="sourcePoint" />
+            <mxPoint x="560" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-61" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="340" as="sourcePoint" />
+            <mxPoint x="320" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-62" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="340" as="sourcePoint" />
+            <mxPoint x="560" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-69" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="950" as="sourcePoint" />
+            <mxPoint x="440" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;GitHub Repository&lt;/div&gt;&lt;div&gt;---------------------------------------&lt;/div&gt;&lt;div&gt;Terraform&lt;/div&gt;&lt;div&gt;Ansible&lt;/div&gt;&lt;div&gt;Python Applications&lt;/div&gt;&lt;div&gt;Architecture Diagrams&lt;/div&gt;&lt;div&gt;Documentation&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="160" x="360" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-74" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="700" as="sourcePoint" />
+            <mxPoint x="440" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-75" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;Recovery Testing&lt;/div&gt;&lt;div&gt;---------------------------------------&lt;/div&gt;&lt;div&gt;VM Restoration&lt;/div&gt;&lt;div&gt;Database Restoration&lt;/div&gt;&lt;div&gt;File Recovery&lt;/div&gt;&lt;div&gt;Integrity Verification&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="360" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-76" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="380" as="sourcePoint" />
+            <mxPoint x="320" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-77" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Azure Backup&lt;div&gt;---------------------------------------VM Recovery points&lt;/div&gt;&lt;div&gt;Backup Scheduling&lt;/div&gt;&lt;div&gt;Retention Policies&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="240" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-78" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="380" as="sourcePoint" />
+            <mxPoint x="560" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-79" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;Application Backup&lt;/div&gt;&lt;div&gt;---------------------------------------PostgreSQL pg_dump&lt;/div&gt;&lt;div&gt;Restic&lt;/div&gt;&lt;div&gt;File / Database Backup&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="480" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-81" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="520" as="sourcePoint" />
+            <mxPoint x="320" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-82" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="520" as="sourcePoint" />
+            <mxPoint x="560" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-84" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="1120" as="sourcePoint" />
+            <mxPoint x="440" y="1080" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-85" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;Infrastructure Archive&lt;/div&gt;&lt;div&gt;---------------------------------------Deployment Definitions&lt;/div&gt;&lt;div&gt;Protected Backups&lt;/div&gt;&lt;div&gt;Securely Stored Secrets&lt;/div&gt;&lt;div&gt;Recovery Procedures&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="160" x="360" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-86" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="1290" as="sourcePoint" />
+            <mxPoint x="440" y="1250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-87" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;Future Reactivation&lt;/div&gt;&lt;div&gt;---------------------------------------&lt;/div&gt;&lt;div&gt;Recreate Infrastructure&amp;nbsp;&lt;/div&gt;&lt;div&gt;Restore Business Data&lt;/div&gt;&lt;div&gt;Validate Connectivity&lt;/div&gt;&lt;div&gt;Resume Deployment&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="160" x="360" y="1290" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
