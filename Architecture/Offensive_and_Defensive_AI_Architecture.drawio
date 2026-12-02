@@ -1,0 +1,130 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="NF6UTdn5KY1XR8uJ9qgs">
+    <mxGraphModel dx="1148" dy="650" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Offensive Security System" vertex="1">
+          <mxGeometry height="40" width="320" x="280" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-88" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="VM12 - Offensive AI&lt;div&gt;----------------------------------Python Controller&lt;/div&gt;&lt;div&gt;Cloud-Hosted AI API&lt;/div&gt;&lt;div&gt;Approve Attack Actions&lt;/div&gt;&lt;div&gt;Target Allowlist&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="370" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-89" edge="1" parent="1" source="pdXSynhcrm1dWzPSMkiw-88" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="130" as="sourcePoint" />
+            <mxPoint x="440" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-90" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Attack Policy Validation&lt;div&gt;----------------------------------Approved Targets Only&lt;/div&gt;&lt;div&gt;Restricted Commands&lt;/div&gt;&lt;div&gt;Execution Time Limits&lt;/div&gt;&lt;div&gt;Isolated Environment&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="370" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-91" edge="1" parent="1" source="pdXSynhcrm1dWzPSMkiw-90" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="290" as="sourcePoint" />
+            <mxPoint x="440" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-92" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="VM 11 - Vulnerable VM&lt;div&gt;----------------------------------&lt;/div&gt;&lt;div&gt;Controlled Testing&lt;/div&gt;&lt;div&gt;Simulated Attacks&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="370" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-93" edge="1" parent="1" source="pdXSynhcrm1dWzPSMkiw-92" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="450" as="sourcePoint" />
+            <mxPoint x="440" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-94" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Security Telemetry&lt;div&gt;----------------------------------Wazuh Agents&lt;/div&gt;&lt;div&gt;Suricata&lt;/div&gt;&lt;div&gt;Applications Logs&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="370" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-95" edge="1" parent="1" source="pdXSynhcrm1dWzPSMkiw-94" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="610" as="sourcePoint" />
+            <mxPoint x="440" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-96" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="VM08 - Wazuh SIEM&lt;div&gt;----------------------------------Detection Rules&lt;/div&gt;&lt;div&gt;Security Alerts&lt;/div&gt;&lt;div&gt;Event Correlation&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="370" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-97" edge="1" parent="1" source="pdXSynhcrm1dWzPSMkiw-96" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="770" as="sourcePoint" />
+            <mxPoint x="440" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-98" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="920" as="sourcePoint" />
+            <mxPoint x="440" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-99" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Defensive Security System" vertex="1">
+          <mxGeometry height="40" width="320" x="280" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-100" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="VM13 - Defensive AI&lt;div&gt;----------------------------------Python Application&lt;br&gt;Cloud-Hosted AI API&lt;/div&gt;&lt;div&gt;Security Investigation&lt;/div&gt;&lt;div&gt;Threat Classification&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="370" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-101" edge="1" parent="1" source="pdXSynhcrm1dWzPSMkiw-100" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="1010" as="sourcePoint" />
+            <mxPoint x="440" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-102" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Response Policy Engine&lt;div&gt;----------------------------------Validate Action&lt;/div&gt;&lt;div&gt;Check Target Allowlist&lt;/div&gt;&lt;div&gt;Protect Critical Assests&lt;br&gt;Enforce Time Limits&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="370" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-103" edge="1" parent="1" source="pdXSynhcrm1dWzPSMkiw-102" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="1170" as="sourcePoint" />
+            <mxPoint x="440" y="1120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-104" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Response Executer&lt;div&gt;----------------------------------OPNsense&lt;/div&gt;&lt;div&gt;Wazuh Response&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="250" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-105" edge="1" parent="1" source="pdXSynhcrm1dWzPSMkiw-104" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="1370" as="sourcePoint" />
+            <mxPoint x="320" y="1320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-106" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Audit Log&lt;div&gt;No Action&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="490" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-107" edge="1" parent="1" source="pdXSynhcrm1dWzPSMkiw-106" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="510" y="1370" as="sourcePoint" />
+            <mxPoint x="560" y="1320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-108" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Response Policy Engine&lt;div&gt;----------------------------------Validate Action&lt;/div&gt;&lt;div&gt;Check Target Allowlist&lt;/div&gt;&lt;div&gt;Protect Critical Assests&lt;br&gt;Enforce Time Limits&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="250" y="1620" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-109" edge="1" parent="1" source="pdXSynhcrm1dWzPSMkiw-108" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="1630" as="sourcePoint" />
+            <mxPoint x="320" y="1580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-110" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="1320" as="sourcePoint" />
+            <mxPoint x="560" y="1320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-111" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="1320" as="sourcePoint" />
+            <mxPoint x="440" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-112" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Authorised" vertex="1">
+          <mxGeometry height="30" width="60" x="250" y="1370" as="geometry" />
+        </mxCell>
+        <mxCell id="pdXSynhcrm1dWzPSMkiw-115" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Rejected" vertex="1">
+          <mxGeometry height="30" width="60" x="490" y="1370" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
