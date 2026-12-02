@@ -283,29 +283,9 @@ VM13 uses a Python application and cloud-hosted AI API to analyse security alert
 
 ### End-to-end security workflow
 
-```text
-VM12 Offensive AI
-        |
-Attack Policy Validation
-        |
-VM11 Authorised Testing Target
-        |
-Security Telemetry (Wazuh / Suricata / Application Logs)
-        |
-VM08 Wazuh SIEM
-        |
-VM13 Defensive AI and Investigation
-        |
-Deterministic Response Policy Engine
-        |
-        +-- Rejected   --> Audit Log / No Action
-        |
-        +-- Authorised --> OPNsense / Wazuh Response
-                                 |
-                          Verification / Audit
-                                 |
-                          Rollback as Required
-```
+<img width="452" height="723" alt="image" src="https://github.com/user-attachments/assets/f9d0991a-c2d5-4d09-8a83-8024b2cbd0c2" />
+
+
 
 ### Evaluation objective
 
@@ -323,19 +303,8 @@ The remote access architecture provides a controlled mechanism for authorised ad
 
 ### Connection flow
 
-```text
-Authorised Laptop
-        |
-Encrypted WireGuard Tunnel
-        |
-VM01 OPNsense VPN Endpoint
-        |
-VPN Access Control and Firewall Policies
-        |
-Management Zone (10.10.90.0/24)
-        |
-Authorised Management Resources / SOC Dashboard
-```
+<img width="350" height="536" alt="image" src="https://github.com/user-attachments/assets/20162384-ef6d-45ea-88ee-0baaeef7b82e" />
+
 
 WireGuard uses public/private key pairs for peer authentication and encrypted communication over UDP. Allowed address ranges, restricted routes and firewall policies determine which resources an authenticated peer can access.
 
